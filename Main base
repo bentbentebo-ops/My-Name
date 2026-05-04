@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+    <meta charset="UTF-8">
+    <title>Om Mathias Gottchalk Nielsen</title>
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #f0f8ff; text-align: center; padding: 50px; }
+        .box { background: white; padding: 20px; border-radius: 15px; box-shadow: 0px 4px 8px rgba(0,0,0,0.1); display: inline-block; }
+        h1 { color: #2c3e50; }
+        p { color: #555; font-size: 1.2em; }
+        .interesser { font-weight: bold; color: #2980b9; }
+    </style>
+</head>
+<body>
+
+    <div class="box">
+        <h1>Hej! Jeg hedder Mathias 👋</h1>
+        <p>Jeg er 13 år gammel og bor på den smukke ø <strong>Møn</strong>.</p>
+        <p>Her kan du læse lidt om, hvad jeg kan lide at lave:</p>
+        
+        <p class="interesser">Mine interesser:</p>
+        <ul style="list-style: none; padding: 0;">
+            <li>🎮 Gaming</li>
+            <li>⚽ Fodbold</li>
+            <li>💻 Kodning og IT</li>
+        </ul>
+
+        <p><em>Velkommen til min side!</em></p>
+    </div>
+
+</body>
+</html>
